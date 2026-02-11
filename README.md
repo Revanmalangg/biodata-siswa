@@ -1,16 +1,53 @@
-# biodata
+# 📱 Aplikasi Biodata Siswa - Flutter & PHP
 
-A new Flutter project.
+Tugas aplikasi biodata siswa menggunakan **Flutter** sebagai Frontend dan **PHP (PDO)** sebagai Backend API dengan database **MySQL**.
 
-## Getting Started
+## 📸 Tampilan Aplikasi
+![Daftar Siswa](screenshots/home.png)
+*Tambahkan screenshot lainnya di sini*
 
-This project is a starting point for a Flutter application.
+## 🛠️ Fitur
+* Menampilkan daftar siswa dari database
+* Menambah data siswa baru
+* Mengubah data siswa yang sudah ada
+* Navigasi antar halaman (Home, Create, Edit, Detail)
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Cara Instalasi
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### 1. Backend (XAMPP)
+* Pindahkan folder `backend_php` ke folder `htdocs`
+* Import database menggunakan file `database.sql`:
+    ```sql
+    CREATE TABLE `siswa` (
+      `id` int(11) NOT NULL AUTO_INCREMENT,
+      `nis` varchar(16) NOT NULL,
+      `nama` varchar(50) NOT NULL,
+      `tplahir` varchar(50) NOT NULL,
+      `tglahir` date NOT NULL,
+      `kelamin` varchar(15) NOT NULL,
+      `agama` varchar(15) NOT NULL,
+      `alamat` varchar(200) NOT NULL,
+      PRIMARY KEY (`id`)
+    );
+    ```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 2. Frontend (Flutter)
+* Pastikan koneksi internet stabil.
+* Ubah IP Address pada file `lib/models/api.dart` sesuaikan dengan IP laptop kamu:
+    ```dart
+    // Contoh: 10.2.16.29
+    static String host = "10.2.16.29"; 
+    ```
+* Jalankan perintah:
+    ```bash
+    flutter pub get
+    flutter run
+    ```
+
+## 📂 Struktur Proyek
+* `lib/models/`: Model data dan konfigurasi API
+* `lib/views/`: Halaman UI (Home, Create, Edit, Detail)
+* `backend_php/`: Script PHP untuk akses database
+
+---
+**Dibuat oleh:** MUHAMMAD REVAN
