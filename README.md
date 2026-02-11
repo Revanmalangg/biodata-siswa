@@ -3,8 +3,12 @@
 Tugas aplikasi biodata siswa menggunakan **Flutter** sebagai Frontend dan **PHP (PDO)** sebagai Backend API dengan database **MySQL**.
 
 ## 📸 Tampilan Aplikasi
-![Daftar Siswa](screenshots/home.png)
-*Tambahkan screenshot lainnya di sini*
+<img width="1365" height="629" alt="image" src="https://github.com/user-attachments/assets/faa05b98-68e4-4f21-92eb-a33bf1a8d9fa" />
+<img width="1366" height="627" alt="image" src="https://github.com/user-attachments/assets/fd6e9b1a-67bd-4e8b-a37b-b7823b69d5ea" />
+<img width="1366" height="631" alt="image" src="https://github.com/user-attachments/assets/89e7bbe9-22f1-4716-94a4-8f1d48954213" />
+<img width="1366" height="621" alt="image" src="https://github.com/user-attachments/assets/c34b99e4-a65c-4c93-a9ff-041e7c33c4a6" />
+
+
 
 ## 🛠️ Fitur
 * Menampilkan daftar siswa dari database
